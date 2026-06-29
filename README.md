@@ -1,5 +1,12 @@
 # RAG Application using LangChain, OpenAI, and FAISS
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-Meta-0467DF?style=for-the-badge&logo=facebook&logoColor=white)
+
 ![RAG Workflow](./Workflow-of-PDF-Summarisation-Tool.webp)
 
 A production-ready Retrieval-Augmented Generation (RAG) pipeline built using LangChain, OpenAI API, and FAISS (Facebook AI Similarity Search) to retrieve relevant context and generate accurate responses using a large language model.
